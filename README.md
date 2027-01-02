@@ -4,7 +4,8 @@
 
 - **Live Hosted Endpoint (MCPize):** https://mcpize.com/mcp/somurobo-crypto-calc-mcp
 - **Streamable HTTP Endpoint:** `https://somurobo-crypto-calc-mcp.mcpize.run` (`Authorization: Bearer YOUR_API_KEY`)
-- **Pricing:** `$29/month` (`SOMUROBO Crypto Pro`, 10,000 requests/month, 60 req/min, `paid_only` enforcement)
+- **Pricing (MCPize):** `$9/month` (`SOMUROBO Crypto Starter`, 1,500 requests/month, 20 req/min) or `$29/month` (`SOMUROBO Crypto Pro`, 10,000 requests/month, 60 req/min). Select the current plan on the [MCPize listing](https://mcpize.com/mcp/somurobo-crypto-calc-mcp).
+- **Glama discovery:** [SOMUROBO Crypto Calculation MCP Server](https://glama.ai/mcp/connectors/online.somurobo/crypto-calc-mcp). Paid subscriptions are available through MCPize.
 - **Safety Posture:** `readOnlyHint: true`, `openWorldHint: false`, `destructiveHint: false`, `idempotentHint: true`. Zero live exchange orders, zero wallet private keys, zero network data redistribution.
 
 > **Mandatory Disclaimer:** All outputs—including India Virtual Digital Asset (VDA) Section 115BBH / Section 194S calculations, Schedule VDA CSV exports, FIFO PnL, risk metrics, and paper simulations—are **provisional, informational, and educational calculation tools only**. They do **not** constitute tax, legal, accounting, or financial advice. Verify all filings with a qualified Chartered Accountant (CA) or licensed advisor.
